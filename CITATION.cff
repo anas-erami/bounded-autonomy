@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Bounded Autonomy: Why Perfect Alignment Is Mathematically Unattainable — and How External Containment Redefines AI Safety"
+authors:
+  - family-names: Erami
+    given-names: Anas
+    affiliation: "Independent Researcher, AI Safety & Systems"
+    email: anaserami17@gmail.com
+version: "1.0"
+date-released: 2026-12-17
+license: CC-BY-4.0
+repository-code: "https://github.com/USERNAME/bounded-autonomy"
+abstract: >-
+  Perfect general verification of non-trivial semantic safety properties for Turing-complete agents is limited by formal undecidability; this does not imply that every individual agent is unsafe. The paper presents Bounded Autonomy as externally enforced operational constraints over time, budget, tools, reversibility, and information flow. It combines scoped mathematical results with case analyses, a toy monitor simulation, and a proposed, unrun study protocol.
+keywords:
+  - AI alignment
+  - AI safety
+  - bounded autonomy
+  - agentic AI
+  - formal verification
+  - Gödel incompleteness
+  - Rice-style undecidability
+  - containment
+  - reference monitors
+  - tool use
+  - long-tail risk
+  - information flow
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
