@@ -6,15 +6,12 @@
 ![Code license: MIT](https://img.shields.io/badge/code-MIT-green)
 ![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status: Preprint](https://img.shields.io/badge/status-preprint-orange)
-![DOI: 10.5281/zenodo.XXXXXXX](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-lightgrey)
+![DOI: 10.5281/zenodo.XXXXXXX](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25363376-lightgrey)
 
-DOI `10.5281/zenodo.25363376` — to be assigned.
+DOI `10.5281/zenodo.25363376` .
 
 Anas Erami — Independent Researcher, AI Safety & Systems — [anaserami17@gmail.com](mailto:anaserami17@gmail.com)
 
-## Status
-
-> This is a preprint. It has not been peer-reviewed. Do not cite as established fact.
 
 ## Table of contents
 
