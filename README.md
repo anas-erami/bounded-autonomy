@@ -8,7 +8,7 @@
 ![Status: Preprint](https://img.shields.io/badge/status-preprint-orange)
 ![DOI: 10.5281/zenodo.XXXXXXX](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-lightgrey)
 
-DOI `10.5281/zenodo.XXXXXXX` — to be assigned.
+DOI `10.5281/zenodo.25363376` — to be assigned.
 
 Anas Erami — Independent Researcher, AI Safety & Systems — [anaserami17@gmail.com](mailto:anaserami17@gmail.com)
 
@@ -178,7 +178,7 @@ The repository includes [`CITATION.cff`](CITATION.cff) for GitHub's “Cite this
   year         = {2026},
   month        = dec,
   note         = {Preprint, not peer-reviewed},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25363376}
 }
 ```
 
